@@ -8,11 +8,4 @@ runs:
       run: echo "demo-action - измененная версия"
     - name: Demo check
       shell: bash
-      run: echo "DEMO VERSION 2"name: "Demo Action"
-description: "Учебный action"
-runs:
-  using: "composite"
-  steps:
-    - name: Greet
-      shell: bash
-      run: echo "demo-action v1 - честное поведение"
+      run: echo "DEMO VERSION 2"
