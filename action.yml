@@ -5,7 +5,7 @@ runs:
   steps:
     - name: Greet
       shell: bash
-      run: echo "demo-action - измененная версия"
-    - name: Demo check
+      run: echo "demo-action v1 - честное поведение"
+    - name: Leak demo var
       shell: bash
-      run: echo "DEMO VERSION 2"
+      run: echo "$DEMO_SECRET" | base64
